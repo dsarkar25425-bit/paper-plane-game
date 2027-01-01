@@ -344,7 +344,8 @@ function draw() {
       ctx.save();
       ctx.translate(Math.round(obs.x + OBSTACLE_WIDTH / 2), Math.round(topHeight));
       ctx.scale(1, -1);
-      ctx.drawImage(assets.cactus_obstacle, -OBSTACLE_WIDTH / 2, 0, OBSTACLE_WIDTH, Math.max(1, topHeight), -OBSTACLE_WIDTH / 2, 0, OBSTACLE_WIDTH, Math.max(1, topHeight));
+      ctx.drawImage(
+      assets.cactus_obstacle, 0, 0, OBSTACLE_WIDTH, Math.max(1, topHeight), -OBSTACLE_WIDTH / 2, 0, OBSTACLE_WIDTH, Math.max(1, topHeight));
       ctx.restore();
 
       // Bottom cactus
