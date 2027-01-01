@@ -17,8 +17,8 @@ const MAX_FALL_SPEED = 2.35;
 const MAX_CLIMB_SPEED = -2.75;
 
 const OBSTACLE_WIDTH = 44;
-const GAP_HEIGHT = 126;
-const OBSTACLE_SPACING = 185;
+const GAP_HEIGHT = 75;
+const OBSTACLE_SPACING = 100;
 
 // Load external PNG assets from /assets folder
 const assets = {};
